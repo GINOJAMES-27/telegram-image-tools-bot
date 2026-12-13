@@ -1,4 +1,5 @@
-python-telegram-bot
-Pillow
-img2pdf
-pypdf
+python-telegram-bot>=22.8,<23
+Pillow>=13.0,<14
+img2pdf>=0.6.3,<0.7
+pypdf>=7.3,<8
+python-dotenv>=1.2,<2

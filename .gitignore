@@ -1,5 +1,21 @@
-venv/
+# Python
 __pycache__/
-uploads/
-outputs/
-.envg
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Runtime files
+uploads/*
+outputs/*
+!uploads/.gitkeep
+!outputs/.gitkeep
+*.pickle
