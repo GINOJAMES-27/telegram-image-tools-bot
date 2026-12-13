@@ -1,5 +1,7 @@
+import asyncio
 import os
 from pathlib import Path
+from unittest.mock import AsyncMock
 
 import pytest
 
@@ -64,3 +66,17 @@ def test_cleanup_stale_files_only_removes_expired_files(tmp_path: Path, monkeypa
     assert not old_file.exists()
     assert fresh_file.exists()
     assert gitkeep.exists()
+
+
+def test_send_output_file_disables_content_type_detection(tmp_path: Path):
+    webp_file = tmp_path / "out.webp"
+    webp_file.write_bytes(b"RIFFtest")
+
+    message = AsyncMock()
+    asyncio.run(bot._send_output_file(message, webp_file, "converted.webp", "done"))
+
+    message.reply_document.assert_awaited_once()
+    kwargs = message.reply_document.call_args.kwargs
+    assert kwargs["filename"] == "converted.webp"
+    assert kwargs["caption"] == "done"
+    assert kwargs["disable_content_type_detection"] is True

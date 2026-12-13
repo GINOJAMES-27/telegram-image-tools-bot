@@ -159,6 +159,7 @@ async def _send_output_file(
             document=file_handle,
             filename=filename,
             caption=caption,
+            disable_content_type_detection=True,
         )
 
 
