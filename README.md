@@ -1,4 +1,7 @@
 # Telegram Image Tools Bot
+<img width="450" height="450" alt="image" src="https://github.com/user-attachments/assets/2cfaa333-ea55-4376-9638-929b162952e7" />
+
+SCAN THE QR TO ACCESS THE TELEGRAM BOT
 
 A Telegram bot for quick image and PDF utilities built with `python-telegram-bot`, `Pillow`, `img2pdf`, and `pypdf`.
 
@@ -59,7 +62,5 @@ Set `BOT_TOKEN` in your platform's environment variables.
 
 
 
-<img width="450" height="450" alt="image" src="https://github.com/user-attachments/assets/2cfaa333-ea55-4376-9638-929b162952e7" />
 
-SCAN THE QR TO ACCESS THE TELEGRAM BOT
 
