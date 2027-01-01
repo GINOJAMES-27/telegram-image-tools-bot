@@ -56,5 +56,10 @@ worker: python bot.py
 ```
 
 Set `BOT_TOKEN` in your platform's environment variables.
-<img width="1560" height="1641" alt="image" src="https://github.com/user-attachments/assets/2cfaa333-ea55-4376-9638-929b162952e7" />
+
+
+
+<img width="450" height="450" alt="image" src="https://github.com/user-attachments/assets/2cfaa333-ea55-4376-9638-929b162952e7" />
+
+SCAN THE QR TO ACCESS THE TELEGRAM BOT
 
